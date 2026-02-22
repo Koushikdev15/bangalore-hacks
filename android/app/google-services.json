@@ -1,0 +1,28 @@
+{
+  "project_info": {
+    "project_number": "1234567890",
+    "project_id": "bangalore-10997",
+    "storage_bucket": "bangalore-10997.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:978328189375:android:5493a4c7d4b0bab69cc90a",
+        "android_client_info": {
+          "package_name": "com.bangalore_hospital"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "AIzaSyB01K_OMuCI85IxAR9SVVXVKBckY5iTcKk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
